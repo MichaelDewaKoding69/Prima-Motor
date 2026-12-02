@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prima Motor – Bengkel Mobil Jatibening, Bekasi</title>
+  <meta name="description" content="Bengkel Mobil Prima Motor - Castrol Auto Service Jatibening, Bekasi. Servis berkala, ganti oli, AC mobil, tune up, dan perawatan mesin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo">
+        <span class="logo__icon">
+          <svg viewBox="0 0 24 24" class="gear-spin"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.9 4.6-.1-2.2 2-1.6-2-3.5-2.4.9a8 8 0 0 0-1.9-1.1L16 3h-4l-.5 2.6a8 8 0 0 0-1.9 1.1l-2.4-.9-2 3.5 2 1.6-.1 1.1.1 1.1-2 1.6 2 3.5 2.4-.9c.6.5 1.2.8 1.9 1.1L12 21h4l.5-2.6c.7-.3 1.3-.6 1.9-1.1l2.4.9 2-3.5-2-1.6Z" transform="translate(-2 0)"/></svg>
+        </span>
+        <span class="logo__text">PRIMA<b>MOTOR</b></span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="nav__toggle">
+      <label for="menu-toggle" class="nav__burger" aria-label="Buka menu"><span></span><span></span><span></span></label>
+
+      <nav class="nav__menu">
+        <a href="#layanan">Layanan</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#promo">Promo</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="https://wa.me/6281953706167" class="btn btn--sm btn--primary" target="_blank">Booking Servis</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <span class="blob blob--1"></span>
+      <span class="blob blob--2"></span>
+      <span class="grid-lines"></span>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge fade-up d1">
+          <span class="dot"></span> Castrol Auto Service · Jatibening, Bekasi
+        </span>
+        <h1 class="fade-up d2">
+          Mobil Sehat,<br>
+          <span class="text-gradient">Perjalanan Tenang.</span>
+        </h1>
+        <p class="hero__lead fade-up d3">
+          Servis berkala, ganti oli, perawatan AC, hingga perbaikan mesin —
+          ditangani mekanik berpengalaman dengan harga transparan.
+        </p>
+        <div class="hero__cta fade-up d4">
+          <a href="https://wa.me/6281953706167" target="_blank" class="btn btn--primary btn--shine">
+            Booking via WhatsApp
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#layanan" class="btn btn--ghost">Lihat Layanan</a>
+        </div>
+
+        <div class="hero__stats fade-up d5">
+          <div class="stat">
+            <strong>4,8<small>★</small></strong>
+            <span>Rating Google</span>
+          </div>
+          <div class="stat">
+            <strong>200+</strong>
+            <span>Ulasan Pelanggan</span>
+          </div>
+          <div class="stat">
+            <strong>08–17</strong>
+            <span>Jam Operasional*</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ilustrasi mobil (SVG) -->
+      <div class="hero__visual fade-in d3">
+        <div class="ring ring--1"></div>
+        <div class="ring ring--2"></div>
+        <svg class="car" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="body" x1="0" x2="1">
+              <stop offset="0" stop-color="#00c46a"/>
+              <stop offset="1" stop-color="#00e0a0"/>
+            </linearGradient>
+          </defs>
+          <path d="M30 120 Q30 95 60 90 L110 85 Q140 50 190 45 L260 45 Q300 48 330 85 L360 92 Q380 96 380 120 L380 128 L30 128 Z" fill="url(#body)"/>
+          <path d="M125 86 Q150 58 190 55 L225 55 L225 86 Z" fill="#0b1220" opacity=".85"/>
+          <path d="M235 55 L262 55 Q290 58 315 86 L235 86 Z" fill="#0b1220" opacity=".85"/>
+          <rect x="345" y="100" width="22" height="8" rx="4" fill="#fff6c2"/>
+          <rect x="36" y="102" width="14" height="7" rx="3" fill="#ff4d4d"/>
+          <g class="wheel" style="transform-origin:100px 128px">
+            <circle cx="100" cy="128" r="26" fill="#0b1220"/>
+            <circle cx="100" cy="128" r="12" fill="#cfd6e4"/>
+            <path d="M100 116v24M88 128h24" stroke="#0b1220" stroke-width="3"/>
+          </g>
+          <g class="wheel" style="transform-origin:300px 128px">
+            <circle cx="300" cy="128" r="26" fill="#0b1220"/>
+            <circle cx="300" cy="128" r="12" fill="#cfd6e4"/>
+            <path d="M300 116v24M288 128h24" stroke="#0b1220" stroke-width="3"/>
+          </g>
+        </svg>
+        <div class="road"></div>
+
+        <div class="float-card float-card--1">
+          <span class="icon">🛢️</span>
+          <div><b>Ganti Oli</b><small>± 30 menit</small></div>
+        </div>
+        <div class="float-card float-card--2">
+          <span class="icon">❄️</span>
+          <div><b>Servis AC</b><small>Dingin maksimal</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Ganti Oli</span><span>✦</span><span>Tune Up</span><span>✦</span><span>Flushing AC</span><span>✦</span>
+      <span>Fuel Filter</span><span>✦</span><span>Rem & Kaki-kaki</span><span>✦</span><span>Isi Nitrogen</span><span>✦</span>
+      <span>Cuci Mobil</span><span>✦</span><span>Scanner Mesin</span><span>✦</span>
+      <span>Ganti Oli</span><span>✦</span><span>Tune Up</span><span>✦</span><span>Flushing AC</span><span>✦</span>
+      <span>Fuel Filter</span><span>✦</span><span>Rem & Kaki-kaki</span><span>✦</span><span>Isi Nitrogen</span><span>✦</span>
+      <span>Cuci Mobil</span><span>✦</span><span>Scanner Mesin</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ================= LAYANAN ================= -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Layanan Kami</span>
+        <h2>Semua kebutuhan mobil Anda, <span class="text-gradient">satu tempat.</span></h2>
+        <p>Dari perawatan rutin sampai perbaikan, kami cek dulu, jelaskan dulu, baru kerjakan.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">🛢️</div>
+          <h3>Ganti Oli & Filter</h3>
+          <p>Oli mesin, oli transmisi, filter oli & udara sesuai spesifikasi pabrikan.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">⚙️</div>
+          <h3>Servis Berkala & Tune Up</h3>
+          <p>Pembersihan throttle body, injektor, busi, dan pengecekan menyeluruh.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">❄️</div>
+          <h3>Flushing & Servis AC</h3>
+          <p>Flushing, fogging, isi freon, dan perbaikan AC yang kurang dingin.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">⛽</div>
+          <h3>Fuel System</h3>
+          <p>Cek & ganti fuel filter, pembersihan saluran bahan bakar.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🛞</div>
+          <h3>Rem & Kaki-kaki</h3>
+          <p>Kampas rem, shockbreaker, spooring, balancing, dan isi nitrogen.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">💻</div>
+          <h3>Scanner & Diagnosa</h3>
+          <p>Diagnosa kerusakan mesin & kelistrikan dengan scanner OBD.</p>
+          <span class="card__price">mulai Rp ---</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KEUNGGULAN / PROSES ================= -->
+  <section class="section section--alt" id="keunggulan">
+    <div class="container split">
+      <div class="split__text reveal">
+        <span class="eyebrow">Kenapa Prima Motor?</span>
+        <h2>Bengkel yang <span class="text-gradient">jujur</span> dan bertanggung jawab.</h2>
+        <p>Pelanggan kami datang lagi bukan karena terpaksa, tapi karena percaya. Setiap pekerjaan dijelaskan sebelum dikerjakan.</p>
+        <ul class="checklist">
+          <li>Mekanik terlatih & bersertifikat</li>
+          <li>Harga transparan, tanpa biaya tersembunyi</li>
+          <li>Sparepart & oli original</li>
+          <li>Garansi pekerjaan servis</li>
+        </ul>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal"><span class="step__num">01</span><div><h4>Booking</h4><p>Hubungi via WhatsApp atau telepon, pilih jadwal.</p></div></div>
+        <div class="step reveal"><span class="step__num">02</span><div><h4>Pengecekan</h4><p>Mekanik memeriksa kondisi mobil secara menyeluruh.</p></div></div>
+        <div class="step reveal"><span class="step__num">03</span><div><h4>Konfirmasi Biaya</h4><p>Rincian pekerjaan & harga disampaikan dulu ke Anda.</p></div></div>
+        <div class="step reveal"><span class="step__num">04</span><div><h4>Selesai & Siap Jalan</h4><p>Mobil dicek ulang sebelum diserahkan kembali.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROMO ================= -->
+  <section class="section" id="promo">
+    <div class="container">
+      <div class="promo reveal">
+        <div class="promo__glow"></div>
+        <div class="promo__text">
+          <span class="eyebrow eyebrow--light">Promo Bulan Ini (dummy)</span>
+          <h2>Flushing AC, gratis <br>Fogging + Cuci Mobil + Nitrogen</h2>
+          <p>Bikin kabin dingin, wangi, dan bersih sekaligus. Kuota terbatas setiap hari.</p>
+        </div>
+        <a href="https://wa.me/6281953706167" target="_blank" class="btn btn--light btn--shine">Klaim Promo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONI (DUMMY) ================= -->
+  <section class="section section--alt" id="testimoni">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Testimoni</span>
+        <h2>Rating <span class="text-gradient">4,8 / 5</span> dari 200+ ulasan Google</h2>
+        <p class="note">*Isi testimoni di bawah masih contoh — ganti dengan ulasan asli pelanggan.</p>
+      </div>
+
+      <div class="testi">
+        <figure class="testi__card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>Contoh ulasan: pelayanannya ramah, mekanik menjelaskan masalah mobil dengan jelas.</blockquote>
+          <figcaption><span class="avatar">A</span> Nama Pelanggan <small>Pemilik Avanza</small></figcaption>
+        </figure>
+        <figure class="testi__card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>Contoh ulasan: servis AC cepat dan hasilnya dingin lagi, harga sesuai.</blockquote>
+          <figcaption><span class="avatar">B</span> Nama Pelanggan <small>Pemilik Xpander</small></figcaption>
+        </figure>
+        <figure class="testi__card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>Contoh ulasan: ganti oli tidak perlu lama menunggu, tempatnya nyaman.</blockquote>
+          <figcaption><span class="avatar">C</span> Nama Pelanggan <small>Pemilik Brio</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOKASI ================= -->
+  <section class="section" id="lokasi">
+    <div class="container split split--map">
+      <div class="info reveal">
+        <span class="eyebrow">Kunjungi Kami</span>
+        <h2>Lokasi & Jam Buka</h2>
+
+        <div class="info__item">
+          <span class="info__icon">📍</span>
+          <p>Jl. Jati Bening No. 90, RT.003/RW.003, Jatibening,<br>Kec. Pondok Gede, Kota Bekasi, Jawa Barat 17412</p>
+        </div>
+        <div class="info__item">
+          <span class="info__icon">📞</span>
+          <p><a href="tel:02184990672">(021) 8499 0672</a><br>WA CS: <a href="https://wa.me/6281953706167" target="_blank">0819-5370-6167</a></p>
+        </div>
+        <div class="info__item">
+          <span class="info__icon">🕗</span>
+          <p>Senin – Sabtu: 08.00 – 17.00<br><small>*Jam dummy, mohon konfirmasi ke bengkel.</small></p>
+        </div>
+        <div class="info__item">
+          <span class="info__icon">📸</span>
+          <p><a href="https://instagram.com/prima.motor.plus" target="_blank">@prima.motor.plus</a></p>
+        </div>
+
+        <a href="https://maps.google.com/?q=Bengkel+Mobil+Prima+Motor+Jatibening" target="_blank" class="btn btn--primary">Petunjuk Arah</a>
+      </div>
+
+      <div class="map reveal">
+        <iframe
+          src="https://www.google.com/maps?q=Bengkel+Mobil+Prima+Motor+Jl.+Jati+Bening+No.90+Bekasi&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta lokasi Prima Motor"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="container cta__inner reveal">
+      <h2>Mobil terasa kurang enak? <br><span class="text-gradient">Cek sekarang, sebelum jadi mahal.</span></h2>
+      <a href="https://wa.me/6281953706167" target="_blank" class="btn btn--primary btn--shine btn--lg">Jadwalkan Servis</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo"><span class="logo__text">PRIMA<b>MOTOR</b></span></a>
+      <p>© 2026 Bengkel Mobil Prima Motor – Castrol Auto Service Jatibening. Website dummy.</p>
+    </div>
+  </footer>
+
+  <!-- Tombol WhatsApp melayang -->
+  <a href="https://wa.me/6281953706167" target="_blank" class="wa-float" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z"/></svg>
+  </a>
+
+</body>
+</html>
